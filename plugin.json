@@ -1,0 +1,17 @@
+{
+  "name": "Squeaky Clean",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EZ4S",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/squeaky-clean-arm32.so",
+  "file64": "VST/squeaky-clean-arm64.so",
+  "description": "Squeaky Clean: a gain / tone / mix effect for the MPC. Describe your plugin here.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
