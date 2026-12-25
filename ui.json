@@ -1,0 +1,20 @@
+{
+  "kit": { "theme": "lime", "accent": "ffb6ff3b" },
+  "qlinkGroups": "rows",
+  "pages": [
+    { "name": "CLEAN", "controls": [
+      { "param": "Mode", "widget": "switch" }, { "param": "Threshold", "widget": "knob" }, { "param": "Range", "widget": "knob" }, { "param": "Output", "widget": "fader" },
+      { "param": "Release", "widget": "knob" }, { "param": "Hold", "widget": "knob" }, { "param": "Keep", "widget": "fader" }, { "param": "Invert", "widget": "switch" },
+      "empty", "empty", "empty", { "widget": "text", "text": "ECHOSCAPE" }
+    ] },
+    { "name": "BANDS", "controls": [
+      { "param": "Sub", "widget": "knob", "polarity": "bipolar" }, { "param": "Bass", "widget": "knob", "polarity": "bipolar" },
+      { "param": "Low Mid", "widget": "knob", "polarity": "bipolar" }, { "param": "Mid", "widget": "knob", "polarity": "bipolar" },
+      { "param": "Hi Mid", "widget": "knob", "polarity": "bipolar" }, { "param": "Presence", "widget": "knob", "polarity": "bipolar" },
+      { "param": "Bright", "widget": "knob", "polarity": "bipolar" }, { "param": "Air", "widget": "knob", "polarity": "bipolar" },
+      { "param": "Solo Sub", "widget": "switch" }, { "param": "Solo Bass", "widget": "switch" }, { "param": "Solo LoMid", "widget": "switch" }, { "param": "Solo Mid", "widget": "switch" },
+      { "param": "Solo HiMid", "widget": "switch" }, { "param": "Solo Pres", "widget": "switch" }, { "param": "Solo Brt", "widget": "switch" }, { "param": "Solo Air", "widget": "switch" }
+    ] }
+  ],
+  "style": { "background": "ff0f1608", "text": "fff6eeff", "muted": "ff8aa070" }
+}
